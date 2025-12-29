@@ -1,0 +1,13 @@
+commands:
+    tts:
+        description: 使用 TTS 朗读文本。
+        usage: tts <text> [-s <speaker>]
+        examples: |-
+            tts 你好世界
+            tts 你好世界 -s speaker1
+        options:
+            speaker: '选择说话人音色。'
+        messages:
+            no-speaker: '未指定说话人音色，请在配置中设置默认说话人或使用 -s 选项指定。'
+            invalid-speaker: '无效的说话人音色：{0}。'
+            generate-failed: 'TTS 生成失败，请稍后再试。'

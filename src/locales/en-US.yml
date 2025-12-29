@@ -1,0 +1,13 @@
+commands:
+    tts:
+        description: Read text aloud using TTS.
+        usage: tts <text> [-s <speaker>]
+        examples: |-
+            tts Hello world
+            tts Hello world -s speaker1
+        options:
+            speaker: 'Select speaker voice.'
+        messages:
+            no-speaker: 'No speaker specified. Please set a default speaker in config or use -s option.'
+            invalid-speaker: 'Invalid speaker voice: {0}.'
+            generate-failed: 'TTS generation failed, please try again later.'

@@ -1,0 +1,61 @@
+{
+    "name": "koishi-plugin-tts-base",
+    "description": "tts 服务基础插件",
+    "version": "1.0.0",
+    "main": "lib/index.cjs",
+    "module": "lib/index.mjs",
+    "typings": "lib/index.d.ts",
+    "exports": {
+        ".": {
+            "import": "./lib/index.mjs",
+            "require": "./lib/index.cjs",
+            "types": "./lib/index.d.ts"
+        },
+        "./package.json": "./package.json"
+    },
+    "type": "module",
+    "files": [
+        "lib",
+        "dist"
+    ],
+    "license": "MIT",
+    "keywords": [
+        "chatbot",
+        "koishi",
+        "plugin",
+        "tts",
+        "tts-base",
+        "service"
+    ],
+    "peerDependencies": {
+        "koishi": "^4.18.10"
+    },
+    "devDependencies": {
+        "esbuild": "^0.20.2",
+        "esbuild-register": "^3.6.0",
+        "eslint": "^8.57.1",
+        "eslint-config-prettier": "^9.1.2",
+        "eslint-config-standard": "^17.1.0",
+        "eslint-plugin-import": "^2.32.0",
+        "eslint-plugin-n": "^16.6.2",
+        "eslint-plugin-prettier": "^5.5.4",
+        "eslint-plugin-promise": "^7.2.1",
+        "koishi-plugin-puppeteer": "^3.9.0"
+    },
+    "koishi": {
+        "description": {
+            "zh": "tts 服务基础插件"
+        },
+        "service": {
+            "implements": [
+                "tts"
+            ]
+        }
+    },
+    "bugs": {
+        "url": "https://github.com/dingyi222666/koishi-plugin-tts-base/issues"
+    },
+    "homepage": "https://github.com/dingyi222666/koishi-plugin-tts-base#readme",
+    "repository": "git@github.com:dingyi222666/koishi-plugin-tts-base.git",
+    "author": "dingyi222666 <dingyi222666@foxmail.com>"
+}
